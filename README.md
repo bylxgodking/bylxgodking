@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/banner.svg" alt="banner" width="100%" />
+<img src="images/banner-v2.svg" alt="banner" width="100%" />
 
 # Hi, I'm bylxgodking 👋
 
