@@ -35,13 +35,17 @@
 
 <div align="center">
 
-<img src="github-profile-summary-cards/profile-details.svg" width="47%" alt="profile details" />
-<img src="github-profile-summary-cards/languages.svg" width="47%" alt="languages" />
+<img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="47%" alt="profile details" />
+<img src="profile-summary-card-output/github_dark/3-stats.svg" width="47%" alt="stats" />
 
 <br />
 
-<img src="github-profile-summary-cards/activity.svg" width="47%" alt="activity" />
-<img src="github-profile-summary-cards/stargazers.svg" width="47%" alt="stargazers" />
+<img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" width="47%" alt="top languages" />
+<img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" width="47%" alt="commit languages" />
+
+<br />
+
+<img src="profile-summary-card-output/github_dark/4-productive-time.svg" width="70%" alt="productive time" />
 
 <br /><br />
 
