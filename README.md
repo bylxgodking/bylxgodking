@@ -2,9 +2,9 @@
 
 <img src="images/banner.svg" alt="banner" width="100%" />
 
-# 罗欣宇 · Yudi Luo
+# Hi, I'm bylxgodking 👋
 
-**Java 后端 / 大模型应用开发 / WebGIS 可视化**
+**Java Backend · LLM Application · WebGIS**
 
 [![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
@@ -19,17 +19,22 @@
 
 ---
 
-## 👨‍💻 关于我
+### 🧠 What I do
 
-- 🎓 计算机相关专业，2026 届，向往来 **后端研发 / 大模型应用开发** 方向发展
-- ☕ Java 技术栈出身，写过 Spring Boot 业务系统，也做过 Vue 3 + TypeScript 的可视化前端
-- 🤖 2025 年起聚焦 **LLM 应用工程**：RAG、Function Calling、Agent、Ollama 本地部署均有实战
-- 🗺️ 对 **WebGIS 三维可视化** 有项目经验（Cesium / Three.js / ECharts GL）
-- 💡 相信好的工程 = 清晰的边界 + 可观测 + 持续迭代
+- ☕ **Backend** — Java / Spring Boot / MyBatis-Plus，写过业务系统，也在意接口设计和代码边界
+- 🤖 **LLM Application** — RAG、Function Calling、Agent、Ollama 本地部署，从 2025 年开始扎根
+- 🗺️ **WebGIS** — Cesium / Three.js / ECharts GL，做过三维可视化
+- 💡 **Believe** — 好的工程 = 清晰的边界 + 可观测 + 持续迭代
+
+### 🛠️ Tech I use
+
+`Java` · `Spring Boot` · `Spring AI` · `LangChain4j` · `RAG` · `Function Calling` · `Ollama` · `Vue 3` · `TypeScript` · `Vite` · `Pinia` · `Cesium` · `Three.js` · `ECharts GL` · `MySQL` · `Redis` · `MinIO` · `Docker` · `Linux`
 
 ---
 
-## 📫 联系方式
+### 📫 Let's connect
+
+> 有想法或合作，随时联系我。
 
 - 📧 Email：[3438906195@qq.com](mailto:3438906195@qq.com)
 - 🐙 GitHub：[@bylxgodking](https://github.com/bylxgodking)
